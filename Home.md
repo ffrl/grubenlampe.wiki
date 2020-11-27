@@ -15,3 +15,20 @@ Entscheidungen
 * Zeit löst einen neuen Salt run aus (Wegen Telekom-Erfahrung zwei Mal pro Tag)
 * Statische Dinge werden weiter in Netbox gepflegt (Interfaces, Peerings und so)
 * Aktualisierung der RIPE-DB wäre sehr nett (Kalle Grubenlampe macht das)
+
+Migration
+
+* Daten werden strukturiert aus laufendem Bird gelsen
+* Übernommen werden
+  * BGP peer IP holen
+  * ip route get -> tunnel interface
+  * beide tunnel IPs
+  * Daten an ASN kleben
+  * IP Assignments werden aus accepted prefixes übernommen
+  * Vielleicht gibt es schlauere Optionen zur Sammlung von IP Assignments
+* Migration muss für altes und neues Internet funktionieren
+* Nutzer können sich Benutzer und Orgs in der Grubenlampe erzeugen
+* Name der Org wird per Default von den ASNs abgeleitet
+* Es gibt einen Claim-Prozess um sich zu Org zuordnen zu lassen
+* Orgs können sich später dann umbenennen
+* Wenn es andere Quellen gibt kann man das direkt noch schlauer abbilden (Freifunk API)
