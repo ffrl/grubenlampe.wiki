@@ -1,6 +1,6 @@
 Welcome to the grubenlampe wiki!
 
-Entscheidungen
+# Entscheidungen
 
 * Es gibt zuerst eine API und ein CLI tool
 * WebGUI kann aber muss ja nicht
@@ -16,7 +16,7 @@ Entscheidungen
 * Statische Dinge werden weiter in Netbox gepflegt (Interfaces, Peerings und so)
 * Aktualisierung der RIPE-DB wäre sehr nett (Kalle Grubenlampe macht das)
 
-Migration
+# Migration
 
 * Daten werden strukturiert aus laufendem Bird gelsen
 * Übernommen werden
